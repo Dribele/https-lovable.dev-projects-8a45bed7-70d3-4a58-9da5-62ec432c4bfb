@@ -1,4 +1,6 @@
-# https-lovable.dev-projects-8a45bed7-70d3-4a58-9da5-62ec432c4bfb
+
+https://career-compass-70.lovable.app
+
 App de plano de carreira criado com a ajuda de IA copilot e o lovable. O
 prompt utilizado foi: Criar um  aplicativo que faça um plano de carreira conforme o prompt abaixo:
 Sua missão é Conduzir uma entrevista estruturada de 7 perguntas para entender:
